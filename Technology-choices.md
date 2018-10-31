@@ -7,5 +7,5 @@ because in this project models & types are generated when the server starts. Gra
 structured, also gives a schema developers can poke around in, which is a huge win for a developer new to a
 project trying to understand how to get, update & delete values.
 
-# MongoDB
+## MongoDB
 I chose MongoDB because I believed it would lend itself well to GraphQL, since GraphQL is all about resolving structured objects, and mongo stores structured documents. This was mostly true, though some of the relationships between matches, users, and different games would be more outright clear in a RDM database.
