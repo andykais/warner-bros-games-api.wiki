@@ -1,5 +1,3 @@
-These are the assumptions I have made when building the api. They detail where behavior is limited, and what I expect the audience of the api to look like.
-
 - Users are created on the main "steam" site, therefore a single game does not have authority to modify or
   create users, only stats & achievements.
 - A game dev team should only modify stats & achievements about their own game.
