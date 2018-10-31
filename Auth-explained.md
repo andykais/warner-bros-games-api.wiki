@@ -39,6 +39,7 @@ There is a screen recording that shows how this is accomplished in
 
 - developers should be saved as users with developer access in the database.
 - `GET` `/auth/developer` should only show game titles that a developer user owns, not all titles.
+- client ids and secrets should only be accessible once, any subsequent request to view them should 'rotate' the secret. 
 
 ##### Incomplete parts of user auth
 
