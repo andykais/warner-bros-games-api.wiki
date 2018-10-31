@@ -1,5 +1,3 @@
-This is where I explain why I used certain technologies.
-
 ## GraphQL
 
 I chose GraphQL over traditional REST endpoints because of the re-usability I can take advantage of, and
