@@ -1,3 +1,4 @@
+## GraphQL User Record API
 This wiki is used for explanations on how pieces of the project work, and why certain choices were made.
 
 #### [[Assumptions]]
