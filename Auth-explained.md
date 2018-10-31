@@ -43,4 +43,5 @@ There is a screen recording that shows how this is accomplished in
 ##### Incomplete parts of user auth
 
 - passwords are stored in plaintext in the database
+- auth endpoints do not have any checks in place for brute force attacks
 
